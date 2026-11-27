@@ -72,6 +72,21 @@ Feel free to reach out at [12433017@mail.sustech.edu.cn](mailto:12433017@mail.su
 
 <div class="pub-card">
   <div class="pub-media">
+    <a href="https://arxiv.org/abs/2611.28707" target="_blank" rel="noopener noreferrer"><img class="pub-thumb" src="{{ '/images/iris_teaser.jpg' | relative_url }}" alt="IRIS overview: a side-view video planner, an inverse dynamics model with eye-in-hand sensing, and the real-world setup" loading="lazy"></a>
+  </div>
+  <div class="pub-info">
+    <div class="pub-title">IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing</div>
+    <div class="pub-authors"><strong>Xiaoxiong Zhang*</strong>, Zhiqiang Zhou*, Tze Ho Elden Tse, Linfang Zheng<sup>†</sup>, Wei Zhang<sup>†</sup></div>
+    <div class="pub-venue">
+      <span class="venue-badge">RA-L 2026</span>
+      <a href="https://arxiv.org/abs/2611.28707" class="pub-link" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+      <a href="https://arxiv.org/pdf/2611.28707" class="pub-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
+    </div>
+  </div>
+</div>
+
+<div class="pub-card">
+  <div class="pub-media">
     <div class="pub-video-wrap">
       <iframe src="https://www.youtube-nocookie.com/embed/fGzu_huiuvE" title="GVF-TAPE project video" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
