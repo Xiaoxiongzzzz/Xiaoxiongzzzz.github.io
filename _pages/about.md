@@ -52,7 +52,7 @@ Feel free to reach out at [12433017@mail.sustech.edu.cn](mailto:12433017@mail.su
         <strong><a href="https://wuji.tech/en" target="_blank" rel="noopener noreferrer">Wuji Tech</a></strong>
         <span class="edu-date">Jul. 2026 – Present</span>
       </div>
-      <div class="edu-degree">Research Intern &nbsp;·&nbsp; Egocentric Pre-training</div>
+      <div class="edu-degree">Research Intern &nbsp;·&nbsp; Robotic Foundation Model</div>
     </div>
   </div>
   <div class="edu-entry">
