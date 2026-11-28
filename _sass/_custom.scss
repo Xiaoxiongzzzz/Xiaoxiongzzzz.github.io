@@ -435,14 +435,19 @@ hr {
   }
 }
 
-// Static teaser image for papers without a video. Figures have a white
-// background, so a hairline border keeps them from bleeding into the card.
+// Static teaser image for papers without a video (16:9, the same footprint as
+// the video embed). Its link wraps the image as a block, without the content
+// links' underline. A diagram is a PNG with a transparent background, so the
+// card shows through it and it needs no frame.
+.pub-media a {
+  display: block;
+  border-bottom: none;
+}
+
 .pub-thumb {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 4px;
-  border: 1px solid $border-warm;
 }
 
 .pub-info {

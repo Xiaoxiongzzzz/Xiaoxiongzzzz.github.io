@@ -72,7 +72,7 @@ Feel free to reach out at [12433017@mail.sustech.edu.cn](mailto:12433017@mail.su
 
 <div class="pub-card">
   <div class="pub-media">
-    <a href="https://arxiv.org/abs/2611.28707" target="_blank" rel="noopener noreferrer"><img class="pub-thumb" src="{{ '/images/iris_teaser.jpg' | relative_url }}" alt="IRIS overview: a side-view video planner, an inverse dynamics model with eye-in-hand sensing, and the real-world setup" loading="lazy"></a>
+    <a href="https://arxiv.org/abs/2611.28707" target="_blank" rel="noopener noreferrer"><img class="pub-thumb" src="{{ '/images/iris_teaser.png' | relative_url }}" alt="IRIS framework: a video planner turns the side view into side-view subgoals, and an inverse dynamics model turns the subgoals, the side view and the eye-in-hand view into an action chunk" width="1120" height="630" loading="lazy"></a>
   </div>
   <div class="pub-info">
     <div class="pub-title">IRIS: Inverse Dynamics from Random Exploration with Eye-in-hand Sensing</div>
