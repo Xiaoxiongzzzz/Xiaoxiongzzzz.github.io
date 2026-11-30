@@ -96,6 +96,8 @@ Feel free to reach out at [12433017@mail.sustech.edu.cn](mailto:12433017@mail.su
     <div class="pub-authors">Chuye Zhang*, <strong>Xiaoxiong Zhang*</strong>, Wei Pan, Linfang Zheng<sup>†</sup>, Wei Zhang<sup>†</sup></div>
     <div class="pub-venue">
       <span class="venue-badge">CoRL 2025</span>
+      <a href="https://arxiv.org/abs/2509.00361" class="pub-link" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+      <a href="https://arxiv.org/pdf/2509.00361" class="pub-link" target="_blank" rel="noopener noreferrer">[PDF]</a>
       <a href="https://clearlab-sustech.github.io/gvf-tape/" class="pub-link" target="_blank" rel="noopener noreferrer">[project page]</a>
     </div>
   </div>
