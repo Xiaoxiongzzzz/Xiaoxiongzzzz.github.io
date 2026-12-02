@@ -8,7 +8,7 @@
 # Site Settings
 locale                   : "en-US"
 title                    : "Xiaoxiong Zhang"
-title_separator          : "·"
+title_separator          : "-"
 name                     : &name "张枭雄"
 description              : &description "Xiaoxiong Zhang — M.S. student in Robotics at SUSTech (CLEAR Lab), advised by Prof. Wei Zhang. Building generalist manipulation policies from in-the-wild manipulation videos."
 url                      : https://Xiaoxiongzzzz.github.io # 将此处改为您的GitHub Pages URL
@@ -279,7 +279,6 @@ whitelist:
   - jekyll-sitemap
   - jekyll-gist
   - jekyll-feed
-  - jekyll-redirect-from
   - jemoji
 
 

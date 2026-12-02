@@ -35,9 +35,9 @@ The site uses Jekyll's **collections** system to organize academic content. Each
 
 **Content flow:**
 1. Individual collection entries are markdown files with YAML front matter
-2. `_pages/` contains top-level pages (homepage at `_pages/about.md` with `permalink: /`, blog index at `_pages/blog.md`, photo gallery at `_pages/moments.md`)
-3. Layouts in `_layouts/` use Liquid templates (`default`, `single`, `archive`) with a single-column editorial Warm Paper design
-4. Active site styles live in `assets/css/editorial.css` (pure CSS, loaded by `_includes/head.html`)
+2. `_pages/` contains top-level pages (homepage at `_pages/about.md` with `permalink: /`)
+3. Layouts in `_layouts/` use Liquid templates; `single` is the default for most content, `talk` for talks
+4. SCSS lives in `_sass/` and is compiled via `assets/css/main.scss`
 
 **Key configuration files:**
 - `_config.yml` — Site-wide settings: author profile, collection definitions, plugin list, default front matter per collection
