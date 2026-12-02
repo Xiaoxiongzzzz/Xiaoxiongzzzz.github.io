@@ -1,16 +1,10 @@
-# main links links
+# Primary site navigation
 main:
-  - title: "Blog"
+  - title: "About"
+    url: /
+
+  - title: "Writing"
     url: /blog/
 
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  # - title: "CV"
-  #   url: /cv/
-    
-  # - title: "Guide"
-  #   url: /markdown/
+  - title: "Moments"
+    url: /moments/
