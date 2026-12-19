@@ -11,6 +11,6 @@
     "2026": 19
   },
   "source": "scholar.google.com",
-  "runner": "ubuntu-latest",
-  "updated": "2026-12-16T00:27:21+00:00"
+  "runner": "ubuntu-24.04-arm",
+  "updated": "2026-12-19T10:06:17+00:00"
 }
