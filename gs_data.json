@@ -1,16 +1,16 @@
 {
   "name": "Xiaoxiong Zhang",
-  "citedby": 21,
-  "citedby5y": 21,
+  "citedby": 22,
+  "citedby5y": 22,
   "hindex": 2,
   "hindex5y": 2,
   "i10index": 1,
   "i10index5y": 1,
   "cites_per_year": {
     "2025": 2,
-    "2026": 19
+    "2026": 20
   },
   "source": "scholar.google.com",
   "runner": "ubuntu-24.04-arm",
-  "updated": "2026-12-19T10:06:17+00:00"
+  "updated": "2026-12-21T11:55:06+00:00"
 }
